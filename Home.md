@@ -1,0 +1,14 @@
+Welcome to the LokaverkefniOnn3 wiki!
+----------------------------------------
+Velkominn í Dagbókin.
+Ég ætla gera verkefni sem notar VSH og GSÖ.
+Var að pæla gera siðu sem er með gagnagrunn sem væri hægt að geyma/kaup eða eitthvað svoleiðis,
+væri lika með Loginn og signup.
+
+Siðan væri með 4-6 siðu(index,Kaup,Loginn,Signup,logged-inn) og notar flex,
+væri með menu uppi, með loginn og signup með.
+
+Index væri með forsiða eða bara beint inn í að skoða myndir með hlutir sem þú gæti kaupt.
+Kaup-siða væri með combo-boxa eða eitthvern veginn til að velja hvað þú ætla að kaupa, en þarf að vera loggaður inn til að nýtta þess eða myndi gera það að þu mundir fá afslátt að vera notandi.
+
+Loginn væri með admin user og venjuleg loginn, admin-inn getur breyt í kaup og getur lika bætt í gagnagrunnurinn
