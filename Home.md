@@ -1,8 +1,6 @@
-Welcome to the LokaverkefniOnn3 wiki!
+# Bragi Þór Halldórsson
 ----------------------------------------
-Bragi Þór Halldórsson
-----------------------------------------
-Velkominn í Dagbókin.
+## Velkominn í Dagbókin.
 Ég ætla gera verkefni sem notar VSH og GSÖ.
 Var að pæla gera siðu sem er með gagnagrunn sem væri hægt að geyma/kaup eða eitthvað svoleiðis,
 væri lika með Loginn og signup.
